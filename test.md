@@ -1,4 +1,4 @@
-``
+```
 import React, { Component } from 'react';
 import ReactDOM from 'react-dom'
 import logo from './logo.svg';
@@ -60,4 +60,4 @@ class App extends Component {
 }
 
 export default App;
-``
+```
